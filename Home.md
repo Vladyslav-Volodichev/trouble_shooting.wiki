@@ -66,6 +66,12 @@ Après application, `netstat` a montré que `named` écoutait sur **`192.168.0.3
 
 **Captures à insérer** — Le `SERVFAIL` du résolveur et le `connection refused` de `soa` avant correction, le `netstat` de `soa` après application, puis les réponses `dig` avec `NOERROR`.
 
+Изображение.png
+Изображение1.png
+Изображение2.png
+
+
+
 
 
 ## Annexe — Compte rendu de l’usage de ChatGPT
